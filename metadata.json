@@ -1,0 +1,6 @@
+{
+  "name": "VELVET",
+  "description": "A premium digital publishing and blog platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
